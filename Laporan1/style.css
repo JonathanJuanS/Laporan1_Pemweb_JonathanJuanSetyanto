@@ -1,0 +1,84 @@
+body {
+    background-color: gray;
+}
+
+/* HALAMAN PERTAMA */
+.NextPage { /* Untuk mengatur tombol next page supaya ada di pojok kanan atas dan memiliki border kotak*/
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 10px 20px;
+    font-size: 16px;
+    text-decoration: none; /* hilangkan garis bawah link */
+    display: inline-block;
+    cursor: pointer; 
+}
+
+.Foto { /* Untuk mengatur posisi foto agar di tengah halaman dan mengatur bentuk foto supaya bulat dan memiliki border*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid black;
+}
+
+.Deskripsi { /* Untuk mengatur border di tengah halaman*/
+    justify-content: center;
+    background: white;
+    border: 2px solid black;
+    padding: 10px;
+    height: auto;
+    width: auto;
+    margin: 20px;
+}
+
+/* HALAMAN KEDUA */
+.PreviousPage { /* Untuk mengatur tombol previous page supaya ada di pojok kiri atas dan memiliki border kotak*/
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 10px 20px;
+    font-size: 16px;
+    text-decoration: none; /* hilangkan garis bawah link */
+    display: inline-block;
+    cursor: pointer;
+}
+
+.Keterangan { /* Untuk mengatur border bagian keterangan yang "Hallo..."*/
+    justify-content: center;
+    background: white;
+    border: 2px solid black;
+    padding: 10px;
+    height: auto;
+    width: auto;
+    margin-top: 100px;
+}
+
+.PreviewPdf { /* Untuk mengatur border di bagian display pdf*/
+    justify-content: center;
+    background: white;
+    border: 2px solid black;
+    padding: 10px;
+    height: 500px;
+    width: auto;
+}
+
+.Penjelasan {
+    justify-content: center;
+    background: white;
+    border: 2px solid black;
+    padding: 10px;
+    height: auto;
+    width: auto;
+    margin-top: 20px;
+}
